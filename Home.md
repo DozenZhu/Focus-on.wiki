@@ -47,11 +47,13 @@ ID	Name	Importance	Initial estimate
 
 Architecture &Design
 • Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
+
 Focus-On的主题是以关注时事为中心，并且添加了学习板块，其整体框架如下：
 
 由一个时事信息板块界面为首页，并且在首页的上方提供板块选择按钮。在界面下方设置有搜索、消息、我等功能按钮，通过按钮可进行相关操作。
 
 Content
+
 • Link to the content (questionnaire, pictures, links etc…)
 
 • This may be in GitHub issues and labelled as Content
