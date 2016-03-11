@@ -7,6 +7,7 @@ Team ：CZorange团队
 • Team member
 
 • Pictures, emails and roles
+
     【Product Owner/Scrum Team】朱冰 email: 1114649306@qq.com
 
     【Scrum Master/Scrum Team】陈媛 email: 1002465196@qq.com
