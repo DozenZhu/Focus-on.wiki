@@ -3,7 +3,7 @@ App name：Focus-On
 Team ：CZorange团队
 •	Team member
 •	Pictures, emails and roles
-     【Product Owner/Scrum Team】朱冰   email: 1114649306@qq.com
+     【Product Owner/Scrum Team】朱冰 email: 1114649306@qq.com
      【Scrum Master/Scrum Team】陈媛 email: 1002465196@qq.com
      【Scrum Master/Scrum Team】杨澈 email:elaisses@163.com
               
@@ -13,7 +13,7 @@ Short description of the app
 
 •	Do not use words such as design, textboxes, screens, pages etc
 Idea Proposal
-•	Link
+•	Link:https://github.com/DozenZhu/Focus-on/wiki/Idea-Proposal
       分析当前新闻app，仿照其界面及模式，设计当前app，加入学习板块，可以适时发布科普知识，以吸引更多人群使用。
 
 Product Backlog
