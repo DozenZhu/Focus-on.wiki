@@ -1,19 +1,19 @@
 Welcome to the Focus-on wiki!
 App name：Focus-On
 Team ：CZorange团队
-•	Team member
-•	Pictures, emails and roles
+• Team member
+• Pictures, emails and roles
      【Product Owner/Scrum Team】朱冰 email: 1114649306@qq.com
      【Scrum Master/Scrum Team】陈媛 email: 1002465196@qq.com
      【Scrum Master/Scrum Team】杨澈 email:elaisses@163.com
               
 Short description of the app
-•	In good English (not technical)
+• In good English (not technical)
 作为学生党，我们常常忙于课业，疏于对时事的关注。但是我们身处信息时代，及时获得最新的时事信息对于我们是很必要的。因此，我们有了这个app的设计灵感，希望能通过这个app，优化我们的时间安排，使我们在关注时事的同时，也可以学到知识。
 
-•	Do not use words such as design, textboxes, screens, pages etc
+• Do not use words such as design, textboxes, screens, pages etc
 Idea Proposal
-•	Link:https://github.com/DozenZhu/Focus-on/wiki/Idea-Proposal
+• Link:https://github.com/DozenZhu/Focus-on/wiki/Idea-Proposal
 分析当前新闻app，仿照其界面及模式，设计当前app，加入学习板块，可以适时发布科普知识，以吸引更多人群使用。
 
 Product Backlog
