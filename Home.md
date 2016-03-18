@@ -20,15 +20,4 @@
 •	Link:https://github.com/DozenZhu/Focus-on/wiki/Idea-Proposal   
 ##Product Backlog
 •	Link：https://github.com/DozenZhu/Focus-on/wiki/product-backlogs
-##Scrums
-•	Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
-•	Sprint 1
-|Sprint|Start|Days|End|Plan|
-|-----:|:----:|:----:|:----:|:----:|
-|1|2016-03-05|22|2016-03-27|1.配置环境，项目需求分析|
-| | | | |2.了解GitHub的使用|
-| | | | |3.设计App基本框架|
-| | | | |4.基本实现主界面的编码|
-| | | | |5.实现四大板块的代码|
-| | | | |6.实现个人主页登录注册界面|
 
