@@ -22,19 +22,14 @@ Team ：CZorange团队
 
 •	Do not use words such as design, textboxes, screens, pages etc
 ##Idea Proposal
-•	Link
-      分析当前新闻app，仿照其界面及模式，设计当前app，加入学习板块，可以适时发布科普知识，以吸引更多人群使用。
-
+•	Link: https://github.com/DozenZhu/Focus-on/wiki/Idea-Proposal
+   
 ##Product Backlog
 •	Link：https://github.com/DozenZhu/Focus-on/wiki/product-backlogs
 ##Architecture &Design
 •	Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
 Focus-On的主题是以关注时事为中心，并且添加了学习板块，其整体框架如下：
 由一个时事信息板块界面为首页，并且在首页的上方提供板块选择按钮。在界面下方设置有搜索、消息、我等功能按钮，通过按钮可进行相关操作。
-##Content
-•	Link to the content (questionnaire, pictures, links etc…)
-•	This may be in GitHub issues and labelled as Content
-•	We need to have access to all the content in one click!
 ##Scrums
 •	Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
 •	Sprint 1
@@ -47,28 +42,3 @@ Focus-On的主题是以关注时事为中心，并且添加了学习板块，其
 | | | | |5.实现四大板块的代码|
 | | | | |6.实现个人主页登录注册界面|
 
-##Testing
-•	Link to bug reports organized by sprint
-o	Sprint 1
-o	Sprint 2
-o	Sprint 3
-o	…
-•	Reports on testing
-##Process description
-•	Reflection on the process used during the project (to be done at the end of the semester)
-##Communications
-•	Description of all the team communication (chats, face-to-face meetings, SMS, social networks…) 
-##Calendar 
-•	Link
-##Tools
-•	List of tools for the project organized by Project Management, Technical and Communications tools
-•	List all the tools
-
-##NB: 
-•	The organization of the wiki is important
-•	The English is important
-•	The form is important. It must be easy for the reader to go through all the material
-•	Create pages if necessary to make the documentation easier to read
-•	Please do not use long urls. Use short urls
-•	The organization of the wiki can be changed but all the components must be available
-•	The size of the images on the wiki must be adapted
