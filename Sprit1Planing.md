@@ -21,51 +21,135 @@ T2：能够在点击各个选项之后有各自的新闻版面
 
 T3：主界面UI改善
 
+
 •搜索界面
+
+
 T4：能够输入关键词搜索相关新闻
+
+
 T5： 搜索框置顶
 
+
 • 消息界面
+
+
 T6：在登录情况下可使用该界面功能
-     T7：消息提示及保留历史消息
-     T8：评论回复消息箱、系统消息箱
+
+
+T7：消息提示及保留历史消息
+
+
+T8：评论回复消息箱、系统消息箱
 
 
 • 个人主页登录注册界面
+
+
 T9：注册个人账号，可设置个人账号名，账号密码，账号根据邮箱或者手机号注册 
+
+
 T10：登录个人账号，采用密码登录
+
+
 T11：个人主页在登录情况下，拥有个人资料记录及头像、收藏的新闻，关注对象及粉丝，我的点赞 
+
+
 #Assign the tasks to dev
 ●	#T1
+
+
 ○	Developer: CY
+
+
 ○	Time: 4 Hours
+
+
 ●	#T2
+
+
 ○	Developer: CY
+
+
 ○	Time: 2 Hours
+
+
 ●	#T3
+
+
 ○	Developer: CY
+
+
 ○	Time: 5 Hours
+
+
 ●	#T4
+
+
 ○	Developer: YC
+
+
 ○	Time: 4 Hours
+
+
 ●	#T5
+
+
 ○	Developer: YC
+
+
 ○	Time: 2Hours
+
+
 ●	#T6
+
+
 ○	Developer: YC
+
+
 ○	Time: 1 Hours
+
+
 ●	#T7
+
+
 ○	Developer: YC
+
+
 ○	Time: 4 Hours
+
+
 ●	#T8
+
+
 ○	Developer: YC
+
+
 ○	Time: 6 Hours
+
+
 ●	#T9
+
+
 ○	Developer: ZB
+
+
 ○	Time: 6 Hours
+
+
 ●	#T10
+
+
 ○	Developer: ZB
+
+
 ○	Time: 6 Hours
+
+
 ●	#T11
+
+
 ○	Developer: ZB
+
+
 ○	Time: 6 Hours
