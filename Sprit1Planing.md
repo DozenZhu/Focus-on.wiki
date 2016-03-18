@@ -1,11 +1,11 @@
-##Sprint goal
+#Sprint goal
 
 1、主界面
 2、新闻界面
 3、搜索界面
 4、消息界面
 5、实现个人主页登录注册界面
-##Label
+#Label
 Sprint 1 backlog
   
 Sprint Start	Days	End	Plan
@@ -17,11 +17,12 @@ Sprint Start	Days	End	Plan
 5.实现四大板块的代码
 6.实现个人主页登录注册界面
           
-##Decompose each story into tasks
+#Decompose each story into tasks
 • 主界面
 T1：能够在左右切换时跟随点击切换选项，这些选项包括各大新闻版块
 T2：能够在点击各个选项之后有各自的新闻版面
 T3：主界面UI改善
+
 •搜索界面
 T4：能够输入关键词搜索相关新闻
 T5： 搜索框置顶
@@ -36,7 +37,7 @@ T6：在登录情况下可使用该界面功能
 T9：注册个人账号，可设置个人账号名，账号密码，账号根据邮箱或者手机号注册 
 T10：登录个人账号，采用密码登录
 T11：个人主页在登录情况下，拥有个人资料记录及头像、收藏的新闻，关注对象及粉丝，我的点赞 
-##Assign the tasks to dev
+#Assign the tasks to dev
 ●	#T1
 ○	Developer: CY
 ○	Time: 4 Hours
