@@ -20,16 +20,11 @@ Team ：CZorange团队
 •	In good English (not technical)
       作为学生党，我们常常忙于课业，疏于对时事的关注。但是我们身处信息时代，及时获得最新的时事信息对于我们是很必要的。因此，我们有了这个app的设计灵感，希望能通过这个app，优化我们的时间安排，使我们在关注时事的同时，也可以学到知识。
 
-•	Do not use words such as design, textboxes, screens, pages etc
 ##Idea Proposal
 •	Link: https://github.com/DozenZhu/Focus-on/wiki/Idea-Proposal
    
 ##Product Backlog
 •	Link：https://github.com/DozenZhu/Focus-on/wiki/product-backlogs
-##Architecture &Design
-•	Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
-Focus-On的主题是以关注时事为中心，并且添加了学习板块，其整体框架如下：
-由一个时事信息板块界面为首页，并且在首页的上方提供板块选择按钮。在界面下方设置有搜索、消息、我等功能按钮，通过按钮可进行相关操作。
 ##Scrums
 •	Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
 •	Sprint 1
