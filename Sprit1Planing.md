@@ -1,10 +1,20 @@
 #Sprint goal
 
 1、主界面
+
+
 2、新闻界面
+
+
 3、搜索界面
+
+
 4、消息界面
+
+
 5、实现个人主页登录注册界面
+
+
 #Label
 Sprint 1 backlog
   
