@@ -2,7 +2,7 @@
 
 ##App name：Focus-On
 
-Team ：CZorange团队
+##Team ：CZorange团队
 
 • Team member
 
