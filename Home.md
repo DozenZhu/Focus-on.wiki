@@ -6,7 +6,7 @@
 
 • Team member:
 
- Owner:朱冰   email: 1114649306qq.com
+ Owner:朱冰  email: 1114649306@qq.com
 
  陈媛 email: 1002465196@qq.com
 
