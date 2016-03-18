@@ -39,7 +39,7 @@ Focus-On的主题是以关注时事为中心，并且添加了学习板块，其
 •	Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
 •	Sprint 1
 |Sprint|Start|Days|End|Plan|
-| -----|:----:| ----:| ----:| ----:|
+| -----:|:----:|:----:|:----:|:----:|
 |1|2016-03-05|22|2016-03-27|1.配置环境，项目需求分析|
 | | | | |2.了解GitHub的使用|
 | | | | |3.设计App基本框架|
