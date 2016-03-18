@@ -8,9 +8,9 @@
 ##Label
 Sprint 1 backlog
   
-*Sprint Start	Days	End	Plan
-*1	2016-03-05	22	2016-03-27	
-*1.配置环境，项目需求分析
+**Sprint Start	Days	End	Plan
+**1	2016-03-05	22	2016-03-27	
+**1.配置环境，项目需求分析
 *2.了解GitHub的使用
 3.设计App基本框架
 4.基本实现主界面的编码
