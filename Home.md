@@ -26,7 +26,7 @@ Team ：CZorange团队
       分析当前新闻app，仿照其界面及模式，设计当前app，加入学习板块，可以适时发布科普知识，以吸引更多人群使用。
 
 ##Product Backlog
-•	Link ：https://github.com/DozenZhu/Focus-on/wiki/product-backlogs
+•	Link：https://github.com/DozenZhu/Focus-on/wiki/product-backlogs
 ##Architecture &Design
 •	Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
 Focus-On的主题是以关注时事为中心，并且添加了学习板块，其整体框架如下：
