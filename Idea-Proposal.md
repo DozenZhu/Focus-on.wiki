@@ -25,8 +25,11 @@ Focus-On使时事跟知识融合在一个app里，可以方便学生一族更好
 
 ##9.	What are the risks associated with the development of this app? Why wouldn’t it be delivered completely, on time and on budget? Identify 4 to 6 risks that are relevant in your case.
 Risk1：Focus-On的UI相比于市场上的新闻app还是较为简单，因为技术仍需在学习中进步，可能对用户的吸引还不够；
+
 Risk2：Focus-On相比于现有的新闻和学习app，所具有的竞争力还不够；
+
 Risk3：Focus-On在8周的时间里可能还不能完善所有功能，在后续的时间我们会继续完善它；
+
 Risk4：Focus-On在预算上应该没有多大的问题，因为我们主要是以在过程中学习为目的来开发这个app的，只要有足够的时间就行。
 
 
