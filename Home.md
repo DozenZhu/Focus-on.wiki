@@ -27,7 +27,7 @@ Team ：CZorange团队
 
 ##Product Backlog
 •	Link to the issues labelled by ‘Product Backlog’
-||*ID*||||*Name*||||*Importance*||||*Initial estimate*||||*Description*||
+||*ID*||  ||*Name*||  ||*Importance*||  ||*Initial estimate*||  ||*Description*||
 
 |1|打开app进入首页|5| |作为用户，希望在主界面能够获得更多有用信息|
 |2|首页分政治、民生、文体、学习四大模块|5| |作为用户，希望在信息的呈现是清楚直观的|
